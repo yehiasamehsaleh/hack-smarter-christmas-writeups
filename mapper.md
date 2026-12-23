@@ -1,6 +1,6 @@
 # Mapper (Medium) - AWS IAM privilege escalation
 
-> **Vulnerability:** an IAM privilege-escalation chain. A starting user who can mint access keys for anyone reaches a second user who can pass a privileged role to Lambda; the Lambda then acts as admin.
+> **Vulnerability:** an IAM privilege escalation chain. A starting user who can mint access keys for anyone reaches a second user who can pass a privileged role to Lambda; the Lambda then acts as admin.
 > **No VM / no VPN** - you are handed an AWS access key + secret and work against a real (sandbox) AWS account. **AWS keys are always redacted here.** The flag value is per-deployment.
 
 ## Starting point
