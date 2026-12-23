@@ -28,6 +28,10 @@ Each writeup documents an authorized solve performed on my own account: the obje
 | 12 | MartiniAD | Easy | Kerberoast -> credential reuse -> DCSync (KRBTGT) | [martiniad.md](martiniad.md) |
 | 13 | Staged | Easy | webshell -> registry autologon -> internal MySQL | [staged.md](staged.md) |
 | 14 | Arasaka | Easy | Kerberoast -> ACL ladder -> AD CS ESC1 | [arasaka.md](arasaka.md) |
+| 15 | Casino | Medium | unauth API login leak -> Jinja2 SSTI RCE -> `adm`-group log -> root | [casino.md](casino.md) |
+| 16 | Embedded | Medium | stored-XSS CSRF MFA-disable -> `file://` SSRF report read | [embedded.md](embedded.md) |
+| 17 | CORS Misconfigurations | Easy (Guided) | reflected / faulty-regex / wildcard CORS audit | [cors.md](cors.md) |
+| 18 | File Upload Attacks | Easy (Guided) | client-side / MIME / magic-byte bypass -> PHP webshell RCE | [fileupload.md](fileupload.md) |
 
 ## Author
 
