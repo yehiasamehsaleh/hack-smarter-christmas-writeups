@@ -14,7 +14,20 @@ Each writeup documents an authorized solve performed on my own account: the obje
 
 | # | Lab | Difficulty | Primary technique | Writeup |
 |---|-----|------------|-------------------|---------|
-| _walkthroughs are added here as each lab is solved and verified_ |
+| 1 | Hunter | Easy | username enumeration via a response-timing side channel | [hunter.md](hunter.md) |
+| 2 | PivotSmarter | Easy | pivoting to a segmented internal web app (TUN tunnel) | [pivotsmarter.md](pivotsmarter.md) |
+| 3 | Welcome | Easy | SMB loot -> spray -> ACL abuse -> AD CS ESC1 | [welcome.md](welcome.md) |
+| 4 | Mapper | Medium | AWS IAM privilege escalation (PassRole + Lambda) | [mapper.md](mapper.md) |
+| 5 | Walnut | Medium | OpenLDAP leak -> NFS `no_root_squash` root | [walnut.md](walnut.md) |
+| 6 | Queued | Medium | LFI `/proc/self/environ` -> SQS inject -> S3 + KMS | [queued.md](queued.md) |
+| 7 | Wordplay | Medium | NFS `no_subtree_check` read -> NOPASSWD ansible | [wordplay.md](wordplay.md) |
+| 8 | New Hire | Easy | SMB -> KeePass -> MSSQL `sa` impersonation | [newhire.md](newhire.md) |
+| 9 | Messenger | Medium | Kerberoast -> ACL -> SeBackup hive dump -> DCSync | [messenger.md](messenger.md) |
+| 10 | Edge | Easy | browser in-memory credential carving | [edge.md](edge.md) |
+| 11 | Incognito Travel | Easy | AWS Cognito email-normalization takeover | [incognito.md](incognito.md) |
+| 12 | MartiniAD | Easy | Kerberoast -> credential reuse -> DCSync (KRBTGT) | [martiniad.md](martiniad.md) |
+| 13 | Staged | Easy | webshell -> registry autologon -> internal MySQL | [staged.md](staged.md) |
+| 14 | Arasaka | Easy | Kerberoast -> ACL ladder -> AD CS ESC1 | [arasaka.md](arasaka.md) |
 
 ## Author
 
