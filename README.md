@@ -32,6 +32,8 @@ Each writeup documents an authorized solve performed on my own account: the obje
 | 16 | Embedded | Medium | stored-XSS CSRF MFA-disable -> `file://` SSRF report read | [embedded.md](embedded.md) |
 | 17 | CORS Misconfigurations | Easy (Guided) | reflected / faulty-regex / wildcard CORS audit | [cors.md](cors.md) |
 | 18 | File Upload Attacks | Easy (Guided) | client-side / MIME / magic-byte bypass -> PHP webshell RCE | [fileupload.md](fileupload.md) |
+| 19 | Attacking LSASS | Easy (Guided) | comsvcs LOLBIN LSASS dump -> pypykatz -> crack NT hash | [lsass.md](lsass.md) |
+| 20 | Race Conditions | Medium | last-byte-sync overrun x4 (overdraw / lockout / desync / cart) + filesystem TOCTOU privesc | [race-conditions.md](race-conditions.md) |
 
 ## Author
 
