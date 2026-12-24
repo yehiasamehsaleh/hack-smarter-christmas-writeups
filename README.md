@@ -40,6 +40,7 @@ Each writeup documents an authorized solve performed on my own account: the obje
 | 24 | ShadowGate2 | Medium | AD CS ESC7 decoy (dead SID) -> Kerberoast the built-in Administrator's SPN -> DA | [shadowgate2.md](shadowgate2.md) |
 | 25 | GitOops | Easy | git-history `terraform.tfstate` leak -> Atlantis plan-time root RCE | [gitoops.md](gitoops.md) |
 | 26 | Millennium | Medium | ADWS-only shadow creds -> PKINIT -> S4U2self altservice -> DCSync KRBTGT | [millennium.md](millennium.md) |
+| 27 | Polution | Easy | client-side prototype pollution (`#__proto__.x=`) -> createContextualFragment DOM XSS -> admin-bot page read | [polution.md](polution.md) |
 
 ## Author
 
