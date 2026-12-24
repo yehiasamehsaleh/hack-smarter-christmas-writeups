@@ -36,6 +36,10 @@ Each writeup documents an authorized solve performed on my own account: the obje
 | 20 | Race Conditions | Medium | last-byte-sync overrun x4 (overdraw / lockout / desync / cart) + filesystem TOCTOU privesc | [race-conditions.md](race-conditions.md) |
 | 21 | Taskflow | Medium | Node `vm` sandbox escape -> DB cred leak -> Gitea Actions host RCE -> docker-group root | [taskflow.md](taskflow.md) |
 | 22 | HealthSmarter | Medium | plain-HTTP S3 fetch -> bcrypt-timing user enum -> MFA bypass -> stored-XSS admin exfil | [healthsmarter.md](healthsmarter.md) |
+| 23 | GateCrasher | Easy | client-side-scored SOC sim - decoy `flag` field + obfuscated bundle constant | [gatecrasher.md](gatecrasher.md) |
+| 24 | ShadowGate2 | Medium | AD CS ESC7 decoy (dead SID) -> Kerberoast the built-in Administrator's SPN -> DA | [shadowgate2.md](shadowgate2.md) |
+| 25 | GitOops | Easy | git-history `terraform.tfstate` leak -> Atlantis plan-time root RCE | [gitoops.md](gitoops.md) |
+| 26 | Millennium | Medium | ADWS-only shadow creds -> PKINIT -> S4U2self altservice -> DCSync KRBTGT | [millennium.md](millennium.md) |
 
 ## Author
 
