@@ -34,6 +34,8 @@ Each writeup documents an authorized solve performed on my own account: the obje
 | 18 | File Upload Attacks | Easy (Guided) | client-side / MIME / magic-byte bypass -> PHP webshell RCE | [fileupload.md](fileupload.md) |
 | 19 | Attacking LSASS | Easy (Guided) | comsvcs LOLBIN LSASS dump -> pypykatz -> crack NT hash | [lsass.md](lsass.md) |
 | 20 | Race Conditions | Medium | last-byte-sync overrun x4 (overdraw / lockout / desync / cart) + filesystem TOCTOU privesc | [race-conditions.md](race-conditions.md) |
+| 21 | Taskflow | Medium | Node `vm` sandbox escape -> DB cred leak -> Gitea Actions host RCE -> docker-group root | [taskflow.md](taskflow.md) |
+| 22 | HealthSmarter | Medium | plain-HTTP S3 fetch -> bcrypt-timing user enum -> MFA bypass -> stored-XSS admin exfil | [healthsmarter.md](healthsmarter.md) |
 
 ## Author
 
