@@ -1,5 +1,7 @@
 # GateCrasher (Easy) - Web / client-side scoring
 
+**HackSmarter lab:** https://www.hacksmarter.org/courses/04dea9f8-3e46-410e-a6f8-a62d78d99a6d/take
+
 > **Chain:** the challenge is a blue-team SOC simulator whose grading runs entirely in the browser, so the scoring logic, the answer key, and the flag itself are all shipped to the client. A misleading "old app version" error on the connect call is really a missing request field; the real flag is an obfuscated constant in the JS bundle gated on a client-side "passed" boolean, while the plaintext `flag` field in the scenario data is a decoy.
 > Flags are per-deployment; shown only as redacted placeholders.
 

@@ -1,5 +1,7 @@
 # Walnut (Medium) - Linux
 
+**HackSmarter lab:** https://www.hacksmarter.org/courses/966a53e1-2045-42c5-9724-0efbe438172e/take
+
 > **Chain:** OpenLDAP bind (with the *POSIX* DN convention, not AD) -> password leaked in an LDAP `description` -> writable SMB share leaks an SSH key -> MD5-named password files -> a user who can write `/etc/exports` via a POSIX ACL and restart NFS -> `no_root_squash` root mount.
 > Flags are per-deployment and read live - not published here.
 

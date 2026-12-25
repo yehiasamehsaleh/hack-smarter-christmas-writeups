@@ -1,5 +1,7 @@
 # Welcome (Easy) - Active Directory
 
+**HackSmarter lab:** https://www.hacksmarter.org/courses/3d1021e5-39bf-41a6-8120-0d9b3e9c5431/take
+
 > **Chain:** low-priv domain cred -> readable HR share -> crack a password-protected onboarding PDF -> spray the default onboarding password -> first shell (credential reuse) -> BloodHound ACL path -> two forced password resets -> AD CS ESC1 -> Domain Admin.
 > **Scenario:** post-phishing red team, handed one valid low-priv credential.
 > Per-deployment flag/hash values are read live and not published here.

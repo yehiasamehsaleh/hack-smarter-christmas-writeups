@@ -1,5 +1,7 @@
 # Wordplay (Medium) - Linux
 
+**HackSmarter lab:** https://www.hacksmarter.org/courses/e26e8323-1a48-414f-8342-ecea9be70d84/take
+
 > **Fast path:** an NFS export without `subtree_check` lets a client forge file handles and read *any* file on the box - including martin's SSH key - skipping the WordPress stage entirely. Then a NOPASSWD `ansible-playbook` sudo rule is root.
 > Flags are per-deployment; the scored answer is the root flag.
 

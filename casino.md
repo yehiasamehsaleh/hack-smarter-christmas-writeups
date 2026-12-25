@@ -1,5 +1,7 @@
 # Casino (Medium) - Linux
 
+**HackSmarter lab:** https://www.hacksmarter.org/courses/cc04f9ec-35e3-4065-b972-9d0b84a7b371/take
+
 > **Chain:** unauthenticated API leaks valid guest login pairs -> captive-portal login -> Jinja2 SSTI in a profile field -> RCE as `www-data` -> world-readable SSH key + shell history leak a `su` password -> a user in group `adm` reads a provisioning log that holds the root sync password -> root.
 > Flags are per-deployment and read live - not published here.
 

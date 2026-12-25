@@ -1,5 +1,7 @@
 # Taskflow (Medium) - Web -> Host
 
+**HackSmarter lab:** https://www.hacksmarter.org/courses/e29f58a3-73bf-4290-a12c-e6c801a3042f/take
+
 > **Chain:** unauth register -> a Node `vm`-module "automation sandbox" is escaped via an injected host-realm **object** (`obj.constructor.constructor("return process")()`) for RCE -> loot the app DB and find service credentials pasted into a task comment -> log into an adjacent Gitea, commit a workflow through the REST contents API -> the self-hosted Actions runner executes it **on the host** (host-executor mode) as a `docker`-group user -> `docker --user 0:0` bind-mount = host root.
 > Flags/credentials are per-deployment and redacted.
 

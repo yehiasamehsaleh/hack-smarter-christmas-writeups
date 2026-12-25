@@ -1,5 +1,7 @@
 # Arasaka (Easy) - Active Directory
 
+**HackSmarter lab:** https://www.hacksmarter.org/courses/f618f837-3060-40a3-81cf-31beeaadf37a/take
+
 > **Chain:** foothold as `faraday` -> Kerberoast `alt.svc` -> `alt.svc` has GenericAll over `yorinobu` (force-change its password) -> `yorinobu` has GenericWrite over `soulkiller.svc` (targeted Kerberoast: write an SPN, roast, crack) -> `soulkiller.svc` can enroll in a vulnerable cert template (`AI_Takeover`, ESC1) -> request a certificate as the privileged `the_emperor` -> recover its NT hash -> Pass-the-Hash -> root flag.
 > Passwords, hashes and flags rotate per deployment and are redacted.
 

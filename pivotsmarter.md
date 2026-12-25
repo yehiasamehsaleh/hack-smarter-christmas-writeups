@@ -1,5 +1,7 @@
 # PivotSmarter (Easy)
 
+**HackSmarter lab:** https://www.hacksmarter.org/courses/f55c9746-5ea7-4da6-bfcf-6ac6e21b2921/take
+
 > **Theme:** network pivoting. You are handed valid credentials; the "vulnerability" is reachability. A web server sits on an internal subnet you cannot route to, behind a Windows host you can.
 > **Flags are per-deployment and read live - not published here.**
 

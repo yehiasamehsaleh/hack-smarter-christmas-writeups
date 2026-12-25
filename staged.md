@@ -1,5 +1,7 @@
 # Staged (Easy) - Windows web -> registry autologon -> internal MySQL
 
+**HackSmarter lab:** https://www.hacksmarter.org/courses/5e8ff30a-d814-42c4-9b88-2f66f2592a8a/take
+
 > **Chain:** an upload/exec flaw drops a PHP webshell (running as the web user `j.smith`) -> read Winlogon autologon credentials from the registry (`p.richardson`) -> stage a small PHP MySQL client onto the box (base64 + `certutil`) -> reach the localhost-only MySQL instance -> read the final config table -> flag.
 > Credentials and the flag rotate per deployment and are redacted.
 

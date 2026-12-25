@@ -1,5 +1,7 @@
 # Queued (Medium) - AWS / EC2
 
+**HackSmarter lab:** https://www.hacksmarter.org/courses/6afb942e-3060-4f4f-84bf-48d572a46181/take
+
 > **Chain:** LFI reads `/proc/self/environ` -> leaked IAM keys -> read a cron script that consumes an SQS queue and trusts the message for a filename -> queue-inject an `authorized_keys` write as `gregor` -> gregor's second IAM creds -> S3 `access.enc` + over-permissive `kms:Decrypt` -> root SSH key.
 > No VPN; you get the EC2 public IP. **AWS keys are always redacted; flags are per-deployment.**
 

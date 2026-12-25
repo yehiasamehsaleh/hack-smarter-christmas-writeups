@@ -1,5 +1,7 @@
 # Race Conditions (Medium) - Web + Linux
 
+**HackSmarter lab:** https://www.hacksmarter.org/courses/f26a5a3e-e73d-43be-b880-be3ea20571d2/take
+
 > **Chain:** five check-then-act races across three linked apps (MWR Bank, MWR MoMo wallet, MWR Swag shop) plus a final filesystem TOCTOU. Each app enforces a limit with a non-atomic read-check-write; firing requests simultaneously (HTTP/1.1 last-byte synchronisation) slips many between the check and the commit. The four web flags concatenate into the SSH password for the fifth: a local privilege escalation via a time-of-check/time-of-use race in a root-run script.
 > Flags are per-deployment; shown only as redacted placeholders.
 

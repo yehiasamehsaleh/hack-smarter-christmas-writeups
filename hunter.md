@@ -1,5 +1,7 @@
 # Hunter (Easy)
 
+**HackSmarter lab:** https://www.hacksmarter.org/courses/19723a54-6e4b-410e-b9e3-371f702e0f5c/take
+
 > **Vulnerability:** username enumeration via a response-time side channel on the password-reset endpoint.
 > **One-line:** the reset page returns an identical "email sent" message for every username, but a valid account is measurably slower because the server actually sends the email - so the clock leaks what the body hides.
 

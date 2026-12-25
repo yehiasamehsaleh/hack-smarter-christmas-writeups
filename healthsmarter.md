@@ -1,5 +1,7 @@
 # HealthSmarter (Medium) - Web
 
+**HackSmarter lab:** https://www.hacksmarter.org/courses/4ad11d75-aefa-4b81-8f4e-8aba6bdc53b7/take
+
 > **Chain:** recover the provided wordlists (an S3 presigned download that fails HTTPS to an SNI-filtering middlebox - fetch it over plain HTTP) -> enumerate the one valid user by a bcrypt-timing side channel under a uniform error -> spray to its password -> the session cookie is issued **before** MFA, so it already authorises the dashboard (MFA-not-enforced bypass) where flag1 is embedded -> stored XSS in a support ticket runs in the admin bot's session to read an admin-only page holding flag2.
 > Per-deployment credentials, the valid-user answer, and flags are redacted.
 

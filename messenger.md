@@ -1,5 +1,7 @@
 # Messenger (Medium) - Active Directory (multi-host)
 
+**HackSmarter lab:** https://www.hacksmarter.org/courses/ff745240-1b1d-46fe-996a-0a567474fd15/take
+
 > **Chain:** foothold as `kyoma` -> Kerberoast `svc_backup` -> abuse its group-write to add into `FILE MANAGEMENT` (nested into DEV/HR) -> spray a recovered password -> WinRM to `FILESRV01` -> remote registry-hive backup (SAM/SYSTEM/SECURITY) -> `moeka` NT hash -> Pass-the-Hash to `MSGSRV01` -> loot a spreadsheet for `moeka`'s cleartext -> pivot to `braun` (Output Messenger app creds) -> `braun` holds WriteDacl on the domain -> grant+DCSync -> Administrator hash -> Pass-the-Hash to `DC01` -> root flag.
 > All passwords, hashes and flags are per-deployment and redacted; the chain is the point.
 

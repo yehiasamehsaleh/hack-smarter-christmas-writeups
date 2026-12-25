@@ -1,5 +1,7 @@
 # GitOops (Easy) - CI/CD / GitOps
 
+**HackSmarter lab:** https://www.hacksmarter.org/courses/d6c75815-8e7b-4d90-9ebf-c619176ae2d9/take
+
 > **Chain:** a self-hosted Gitea behind an nginx reverse proxy exposes a public Terraform repo whose git history still contains a committed-then-deleted state file. Default infrastructure-as-code credentials give write access to a private repo that an Atlantis GitOps runner auto-plans on every pull request - and Atlantis runs as root. A Terraform `data "external"` block in a PR executes an arbitrary program at `plan` time, as root, before any human approves an apply.
 > Per-deployment credentials, secrets, and flags are redacted.
 

@@ -1,5 +1,7 @@
 # ShadowGate2 (Medium) - Active Directory
 
+**HackSmarter lab:** https://www.hacksmarter.org/courses/6f9f20a1-0381-4e65-8456-6a278f5b2918/take
+
 > **Chain:** a single-DC domain where the headline AD CS "ESC7" is a deliberate decoy - the privileged CA right belongs to an orphaned, tombstoned SID, so every certificate-abuse path returns Access Denied. The real path is a classic: the built-in Administrator runs the MSSQL service, so it carries an SPN and is Kerberoastable; crack its service ticket offline and you are Domain Admin.
 > Per-deployment credentials, hashes, and flags are redacted or shown as format only.
 

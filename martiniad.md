@@ -1,5 +1,7 @@
 # MartiniAD (Easy) - Active Directory
 
+**HackSmarter lab:** https://www.hacksmarter.org/courses/8da0b008-7692-4c3f-a861-b7a02a536e7b/take
+
 > **Chain:** Kerberoast a service account -> crack it -> the same password is reused by a privileged account (service <-> human credential reuse) -> that account can replicate directory changes -> DCSync / secretsdump -> the KRBTGT hash (the scored answer).
 > Hashes and flags rotate per deployment and are redacted.
 

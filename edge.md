@@ -1,5 +1,7 @@
 # Edge (Easy) - Windows / browser in-memory credential carving
 
+**HackSmarter lab:** https://www.hacksmarter.org/courses/9e79d5ba-34f9-4202-a58c-c7bb45491f47/take
+
 > **Chain:** WinRM as `jmorris` -> the browser's on-disk cookies/passwords are App-Bound-Encrypted (ABE v20) and will not decrypt off-box, so dump the **running browser process memory** and carve the plaintext credential from it -> impersonate the recovered service account -> read a PuTTY config for a second credential -> WinRM as admin -> root flag.
 > Credentials and the flag rotate per deployment and are redacted.
 

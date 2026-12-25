@@ -1,5 +1,7 @@
 # CORS Misconfigurations (Easy, Guided) - Web
 
+**HackSmarter lab:** https://www.hacksmarter.org/courses/faadf913-b0ba-424c-9cc5-63684879ed98/take
+
 > **Chain:** a hub exposes three authenticated subsystems, each with a different CORS flaw on its `GET /api/data` endpoint (called with `credentials: 'include'`). Audit each by sending a forged `Origin` and reading the `Access-Control-Allow-Origin` (ACAO) + `Access-Control-Allow-Credentials` (ACAC) response: **Reflected Origin** (critical), **Faulty Regex** (critical, the sneaky one), and **Wildcard `*`** (low).
 > This is a guided lab; per-deployment credentials are read live and not published here.
 

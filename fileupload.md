@@ -1,5 +1,7 @@
 # File Upload Attacks (Easy, Guided) - Web
 
+**HackSmarter lab:** https://www.hacksmarter.org/courses/164a2fad-5d1c-4045-a8cb-56dd0c6fad99/take
+
 > **Chain:** a PHP/Apache "File Upload Workshop" with three levels, each adding a weaker-than-it-looks check. Bypass all three to drop a PHP webshell and get RCE as `www-data`: **(1)** client-side JavaScript validation, **(2)** `Content-Type` (MIME) validation, **(3)** magic-byte deep inspection defeated with a polyglot.
 > Plus the real-world case it teaches: the GhostCMS SVG stored-XSS, CVE-2024-23724.
 

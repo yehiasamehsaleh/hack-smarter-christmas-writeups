@@ -1,5 +1,7 @@
 # Mapper (Medium) - AWS IAM privilege escalation
 
+**HackSmarter lab:** https://www.hacksmarter.org/courses/d4c6b154-23be-44ee-b15b-4efb860e053f/take
+
 > **Vulnerability:** an IAM privilege escalation chain. A starting user who can mint access keys for anyone reaches a second user who can pass a privileged role to Lambda; the Lambda then acts as admin.
 > **No VM / no VPN** - you are handed an AWS access key + secret and work against a real (sandbox) AWS account. **AWS keys are always redacted here.** The flag value is per-deployment.
 

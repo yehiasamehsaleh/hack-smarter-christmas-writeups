@@ -1,5 +1,7 @@
 # Millennium (Medium) - Active Directory
 
+**HackSmarter lab:** https://www.hacksmarter.org/courses/b27de94a-31a0-4af9-8551-c2f5407e3b7e/take
+
 > **Chain:** a single DC with SMB and LDAP firewalled off, leaving Active Directory Web Services (ADWS, TCP 9389) as the only management channel. From an assumed-breach low-privilege user, ADWS-only shadow-credential writes - first on a user, then on the DC machine account - lead through PKINIT to the DC's own hash, an S4U2self "altservice" ticket impersonating a Domain Admin, a WinRM shell, and finally a DCSync of the KRBTGT hash.
 > Per-deployment credentials, hashes, and flags are redacted or shown as format only.
 

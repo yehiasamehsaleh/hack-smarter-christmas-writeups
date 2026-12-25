@@ -1,5 +1,7 @@
 # Embedded (Medium) - Web
 
+**HackSmarter lab:** https://www.hacksmarter.org/courses/e67de997-e6bc-4a21-8ef4-dc0f66211495/take
+
 > **Chain:** low-priv login -> a second user's password recovered via an un-rate-limited uniqueness oracle -> stored XSS delivers a CSRF that disables that user's MFA (the disable endpoint has no CSRF token / no password re-prompt) -> log in as the now-MFA-free user -> the report generator inlines `file://` URLs with no scheme allow-list (SSRF-to-local-file-read) -> read the flag.
 > The flag is per-deployment and read live - not published here.
 

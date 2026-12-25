@@ -1,5 +1,7 @@
 # New Hire (Easy) - Windows / SMB loot -> KeePass -> MSSQL sa-impersonation
 
+**HackSmarter lab:** https://www.hacksmarter.org/courses/1b2c3202-4d4f-4d4d-98ec-f7dd9c873c52/take
+
 > **Path:** an open HR share leaks a shared onboarding password and the new-hire naming convention. Spraying it finds a live account, whose IT share holds a KeePass vault. Cracking the vault gives a WinRM user who can impersonate `sa` on a localhost-only SQL Server; the SQL service runs as the `sysadmin` account, so `xp_cmdshell` reads a shortcut in sysadmin's Documents whose Arguments field holds the scored password.
 > The scored answer is the sysadmin user's password. Credentials below rotate per deployment; the method is the point.
 

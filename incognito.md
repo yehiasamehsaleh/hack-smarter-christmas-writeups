@@ -1,5 +1,7 @@
 # Incognito Travel (Easy) - AWS Cognito email-normalization account takeover
 
+**HackSmarter lab:** https://www.hacksmarter.org/courses/10115bdd-ca15-49c4-b34c-670645fc55ab/take
+
 > **Chain:** the SPA ships its Cognito config to the browser -> self-register a throwaway user -> use the authenticated `UpdateUserAttributes` call to change your email to a CASE-VARIANT of the admin's address -> the app treats the two as the same identity on one code path but not another (normalization mismatch) -> log in and read the admin's `/profile`, which returns the flag.
 > No VM/VPN. The flag rotates per deployment and is redacted.
 

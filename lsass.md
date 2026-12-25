@@ -1,5 +1,7 @@
 # Attacking LSASS (Easy, Guided) - Windows
 
+**HackSmarter lab:** https://www.hacksmarter.org/courses/4261d023-900a-443b-8d10-cdc2ee2dddb5/take
+
 > **Chain:** with Administrator RDP access to a standalone Windows host, dump the `lsass.exe` process memory using a living-off-the-land binary (no third-party tool uploaded), pull the dump offline, and parse it to recover a user's NTLM hash - then crack the hash to its plaintext password.
 > Per-deployment hashes/passwords rotate; shown here only as format examples.
 
