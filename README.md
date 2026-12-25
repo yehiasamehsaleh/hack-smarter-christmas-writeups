@@ -44,6 +44,7 @@ Each writeup documents an authorized solve performed on my own account: the obje
 | 28 | [Foundations of Ethical Hacking](https://www.hacksmarter.org/courses/057aa59d-5bc1-42f9-bb74-ef14c340e73a/take) | Course | intro / concept course (no exploitation) | [foundations.md](foundations.md) |
 | 29 | [IAM Enumeration](https://www.hacksmarter.org/courses/b6ead7c6-6e3a-4d12-b9fa-fcd58b037147/take) | Easy (Guided) | read-only AWS IAM enumeration - flags in policy / role / group metadata | [iam-enumeration.md](iam-enumeration.md) |
 | 30 | [Data Secrets](https://www.hacksmarter.org/courses/30e7f465-e589-4d44-86eb-4d3fb17e1f5f/take) | Medium | EC2 user-data SSH -> IMDS instance role -> Lambda env keys -> Secrets Manager | [data-secrets.md](data-secrets.md) |
+| 31 | [Second](https://www.hacksmarter.org/courses/32a677fd-323b-4236-ae70-3cda82d9c0b4/take) | Medium | AWS cred chain -> WordPress 6.9 `batch/v1` route-confusion pre-auth RCE (wp2shell) -> IMDS role -> Secrets Manager | [second.md](second.md) |
 
 ## Author
 
