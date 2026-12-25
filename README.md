@@ -41,6 +41,9 @@ Each writeup documents an authorized solve performed on my own account: the obje
 | 25 | [GitOops](https://www.hacksmarter.org/courses/d6c75815-8e7b-4d90-9ebf-c619176ae2d9/take) | Easy | git-history `terraform.tfstate` leak -> Atlantis plan-time root RCE | [gitoops.md](gitoops.md) |
 | 26 | [Millennium](https://www.hacksmarter.org/courses/b27de94a-31a0-4af9-8551-c2f5407e3b7e/take) | Medium | ADWS-only shadow creds -> PKINIT -> S4U2self altservice -> DCSync KRBTGT | [millennium.md](millennium.md) |
 | 27 | Polution | Easy | client-side prototype pollution (`#__proto__.x=`) -> createContextualFragment DOM XSS -> admin-bot page read | [polution.md](polution.md) |
+| 28 | [Foundations of Ethical Hacking](https://www.hacksmarter.org/courses/057aa59d-5bc1-42f9-bb74-ef14c340e73a/take) | Course | intro / concept course (no exploitation) | [foundations.md](foundations.md) |
+| 29 | [IAM Enumeration](https://www.hacksmarter.org/courses/b6ead7c6-6e3a-4d12-b9fa-fcd58b037147/take) | Easy (Guided) | read-only AWS IAM enumeration - flags in policy / role / group metadata | [iam-enumeration.md](iam-enumeration.md) |
+| 30 | [Data Secrets](https://www.hacksmarter.org/courses/30e7f465-e589-4d44-86eb-4d3fb17e1f5f/take) | Medium | EC2 user-data SSH -> IMDS instance role -> Lambda env keys -> Secrets Manager | [data-secrets.md](data-secrets.md) |
 
 ## Author
 
